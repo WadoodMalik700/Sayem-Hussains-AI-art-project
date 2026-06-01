@@ -75,7 +75,7 @@ function generateArt() {
   }
 
   title = generateTitle();
-  systemStatement = "A non-human generative system produces compositions through stochastic processes.";
+  systemStatement = "AI art generation";
 }
 
 function drawShapes() {
